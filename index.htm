@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brightdawn Hotel | Delicious Meals</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f5ef;
+            color: #222;
+        }
+
+        header {
+            background: #123d2c;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            background: #194b35;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 19px;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: #e5a83b;
+            color: #222;
+            padding: 14px 25px;
+            margin-top: 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .menu {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+  .food-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.food {
+    background: white;
+    width: 100%;
+    min-width: 0;
+    padding: 0 0 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000015;
+    transition: transform 0.3s ease;
+}
+
+.food img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.food h3,
+.food p {
+    padding: 0 15px;
+}
+
+.food:hover {
+    transform: translateY(-5px);
+}
+
+/* Tablet and smaller screens */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 70px 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .menu, .about, .contact {
+        padding: 40px 5%;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .food img {
+        height: 160px;
+    }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
+
+.food {
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.food:hover {
+    transform: translateY(-5px);
+}
+
+.food p {
+    line-height: 1.6;
+    color: #555;
+}
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
+
+.contact p {
+    margin: 15px;
+    line-height: 1.6;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Brightdawn Hotel</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Brightdawn Hotel</h1>
+
+        <p>Enjoy delicious food, great taste and excellent service.</p>
+
+        <a href="#menu">Explore Our Menu</a>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Delicious Menu</h2>
+
+        <div class="food-container">
+
+    <div class="food">
+        <img src="images/chicken.jpg"
+             alt="Delicious fried chicken">
+        <h3>Fried Chicken</h3>
+        <p>Enjoy our delicious crispy chicken.</p>
+    </div>
+
+    <div class="food">
+        <img src="images/chips.jpg"
+             alt="Fresh golden chips">
+        <h3>Chips</h3>
+        <p>Fresh and tasty golden fries.</p>
+    </div>
+
+    <div class="food">
+        <img src="images/fish.jpg"
+             alt="Delicious fish">
+        <h3>Fish</h3>
+        <p>Enjoy deliciously prepared fish.</p>
+    </div>
+
+</div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Brightdawn Hotel</h2>
+
+        <p>
+            We are passionate about serving delicious meals
+            and giving our customers a wonderful experience.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+
+    <h2>Contact Brightdawn Hotel</h2>
+    <p>Location: KIsii next to Guardmart supermarket staage</p>
+
+    <p>We are ready to serve you!</p>
+
+    <a class="whatsapp-button"
+       href="https://wa.me/254725574940?text=Hello%20Brightdawn%20Hotel,%20I%20would%20like%20to%20place%20an%20order."
+       target="_blank">
+       Chat With Us on WhatsApp
+    </a>
+
+    <p>Call us: +254 725574940</p>
+
+    <p>Email: violet.va222@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Brightdawn Hotel. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
